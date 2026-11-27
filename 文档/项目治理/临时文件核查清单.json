@@ -1,0 +1,203 @@
+{
+  "核查日期": "2026-11-26",
+  "备份归档": "C:\\Users\\asus\\AppData\\Local\\Temp\\CoreCoder-临时文件整理前-20261126.zip",
+  "归档SHA256": "8db12029a9f8b773adcab8e95fba4d19ed2f987b9ba6a9d941f4769e3c1c6e16",
+  "说明": "仅列出已读取并备份的临时目录直属文件；受限测试缓存单独记录。",
+  "文件": [
+    {
+      "原路径": ".tmp/source-course-audit-20261120.xml",
+      "字节数": 21294,
+      "SHA256": "bc715660d1be683c4ce1b6cb26efce7920ce632faa448ed5942816adf4cd9215",
+      "处理": "与学习验证证据逐字相同",
+      "新路径": "evals/results/学习验证/源码课程验证-20261120.xml"
+    },
+    {
+      "原路径": ".tmp/tutorial-CoreCoder.md",
+      "字节数": 67125,
+      "SHA256": "dfb2f02667da9d75a05f759677f571733916251a526ecd999f449e756c815e8d",
+      "处理": "临时辅助或草稿，归档后清理"
+    },
+    {
+      "原路径": ".tmp/tutorial-CoreCoder.raw.md",
+      "字节数": 53137,
+      "SHA256": "449d0066149e03f01d55337bb5dc2e99d2265028b072560b8e563348a5048474",
+      "处理": "临时辅助或草稿，归档后清理"
+    },
+    {
+      "原路径": ".tmp/整理工作区.py",
+      "字节数": 15679,
+      "SHA256": "5975a1e89c1c0648a37479b9f09f83899f49677196ed36c4bcff5cb9f011cd45",
+      "处理": "临时辅助或草稿，归档后清理"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/base_pip.py",
+      "字节数": 316,
+      "SHA256": "c8288a9cca756dd6561d29958b10088e146b42e09df5936aebce93191875d961",
+      "处理": "临时辅助或草稿，归档后清理"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/debug_cancel.py",
+      "字节数": 1226,
+      "SHA256": "191ab505984f207650f8576963cad94fb73c91fcb7ffd01416c6de0fb3566dda",
+      "处理": "临时辅助或草稿，归档后清理"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/debug_order.py",
+      "字节数": 1351,
+      "SHA256": "f057bb4f147c9d271ce4b8b57546a7586afce6dafd1041af503fca278e94a4ff",
+      "处理": "临时辅助或草稿，归档后清理"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/eval-baseline.json",
+      "字节数": 97235,
+      "SHA256": "a4ebb105bd62aa083efc7a307935c62a8a307c2d190724c54e349ca7fc8e1ac5",
+      "处理": "迁入历史机器证据",
+      "新路径": "evals/results/历史验证/早期基线评估.json"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/eval-baseline.md",
+      "字节数": 8634,
+      "SHA256": "9e0550a6e7abfd5237ef219eafd2573fc1d06ac241c99b77f39ee43f13c27209",
+      "处理": "迁入中文历史报告",
+      "新路径": "文档/评估报告/历史验证/早期基线评估.md"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/eval-candidate.json",
+      "字节数": 95014,
+      "SHA256": "6299e73da30b07047938e2d900934071d08f87c510cacdbed849ff05180bcb6f",
+      "处理": "迁入历史机器证据",
+      "新路径": "evals/results/历史验证/早期候选评估.json"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/eval-candidate.md",
+      "字节数": 8595,
+      "SHA256": "c8e403138dcf85bc43894604ce2697ca0d9bfa9d7f3a8fc07611656820cbf749",
+      "处理": "迁入中文历史报告",
+      "新路径": "文档/评估报告/历史验证/早期候选评估.md"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/fetch_verified_wheel.py",
+      "字节数": 1515,
+      "SHA256": "597f957fee98f5320f39dc2d57cb14a98f975c1bb8345470dedb7c87ea433ce5",
+      "处理": "临时辅助或草稿，归档后清理"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/final_environment_checks.py",
+      "字节数": 1719,
+      "SHA256": "cde3a403329060d0f22ec8b850236bdcfc530499ecfb36c66a732824070ee20b",
+      "处理": "临时辅助或草稿，归档后清理"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/finalize_delivery.py",
+      "字节数": 4543,
+      "SHA256": "d572f73a5b46f7f7d838fc36fa46baaff4f704c8bdc9490465124df3eebf9e87",
+      "处理": "临时辅助或草稿，归档后清理"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/llm-engineering-baseline.json",
+      "字节数": 99563,
+      "SHA256": "92c53459062fb6317554db36ea9d870bfd18c5e57165ab814c75b8d3f6d1c38f",
+      "处理": "已核对与正式基线、候选或对照报告相同；归档后移除重复副本"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/llm-engineering-baseline.md",
+      "字节数": 8647,
+      "SHA256": "f0f8c5da11d14cfc0de28165467da468259e1c1ee42ef3a5efab9a0cae75c24f",
+      "处理": "已核对与正式基线、候选或对照报告相同；归档后移除重复副本"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/llm-engineering-candidate.json",
+      "字节数": 97356,
+      "SHA256": "d77e33ff6fc1a5bff11aae630077932c0c33cb50d88ca27257615cb2ac35463f",
+      "处理": "已核对与正式基线、候选或对照报告相同；归档后移除重复副本"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/llm-engineering-candidate.md",
+      "字节数": 8613,
+      "SHA256": "d7dcc5e067d04b4c1c6639ff1c48a6fc63c661ede2a73e559056859852d7f0bd",
+      "处理": "已核对与正式基线、候选或对照报告相同；归档后移除重复副本"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/llm-engineering-comparison.md",
+      "字节数": 5152,
+      "SHA256": "43f325a23f1512142d5a877e6d0015322fc59d741d8abfe55d6a221c8144ff24",
+      "处理": "已核对与正式基线、候选或对照报告相同；归档后移除重复副本"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/local_keyword_smoke.py",
+      "字节数": 3354,
+      "SHA256": "89bb788f497949314f84b8feb094e55f07e6f4ae94634b391bafa941eacecf6a",
+      "处理": "临时辅助或草稿，归档后清理"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/mcp_bridge_smoke.py",
+      "字节数": 1704,
+      "SHA256": "5a8a5e14e90b98779c64d4cd596510e31c5e7a8c139046eec504e83ea3d25d7f",
+      "处理": "临时辅助或草稿，归档后清理"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/mcp_smoke.py",
+      "字节数": 2026,
+      "SHA256": "61790e0601a35c591366f877e4d0f64b6a7f8d249d59a18e2e03778fd4ecb7d6",
+      "处理": "临时辅助或草稿，归档后清理"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/pytest-baseline-2.log",
+      "字节数": 1018,
+      "SHA256": "26403980c4194f67f7bf76a5d87a068c2d9ca03e683e53ad1dd613ac16a6482d",
+      "处理": "临时辅助或草稿，归档后清理"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/record_check.py",
+      "字节数": 1039,
+      "SHA256": "f24a7cebbd6200743613adff88eac080b79e80a9156ed28ca58f1d868e186510",
+      "处理": "整合为通用命令记录工具",
+      "新路径": "scripts/record_check.py"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/scope_probe.py",
+      "字节数": 618,
+      "SHA256": "0b04098a702e8864f9ef82cc271dd9564863e0e1e0269a4054bcd33d179ef42f",
+      "处理": "临时辅助或草稿，归档后清理"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/sdk_environment_smoke.py",
+      "字节数": 1422,
+      "SHA256": "7fe7210fa3b3b8740ff66b5c4fc52722dab113a3daaa8721f825227c99cf215f",
+      "处理": "临时辅助或草稿，归档后清理"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/tool-protocol-eval.json",
+      "字节数": 16836,
+      "SHA256": "09cf52b7ce31b8900d05cebbce5737c05c2b2bcbbed127e8228d3a073cbb69cb",
+      "处理": "迁入历史机器证据",
+      "新路径": "evals/results/历史验证/工具契约试验.json"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/tool-protocol-eval.md",
+      "字节数": 2304,
+      "SHA256": "48c3c17186fbe7e5b2666fa1d23f82b2305967c6f1640ff520fdf6fc8e2ee81e",
+      "处理": "迁入中文历史报告",
+      "新路径": "文档/评估报告/历史验证/工具契约试验.md"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/update_source_counts.py",
+      "字节数": 2005,
+      "SHA256": "a7ad84d77b004df1a861d457902abe2121a460f804d062c4f7579b6f8fff5ac7",
+      "处理": "已整合为维护脚本",
+      "新路径": "scripts/update_doc_metrics.py"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/verify_prompt_wheel.py",
+      "字节数": 1273,
+      "SHA256": "05491ea3b98bc626a93b6ca10f07493fe05cc9bbee44183594c2629bcde95ad6",
+      "处理": "临时辅助或草稿，归档后清理"
+    },
+    {
+      "原路径": "CoreCoder/.tmp/wheel_install_checks.py",
+      "字节数": 4538,
+      "SHA256": "aac96d73ecc0b46da6ee0947761f50724208d133106eb9245c6a458e70bcdc1b",
+      "处理": "临时辅助或草稿，归档后清理"
+    }
+  ]
+}

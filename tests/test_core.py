@@ -38,7 +38,7 @@ def test_version():
 def test_readme_line_counts_are_current():
     # The LoC numbers are the brand of this repo. If the engine or the
     # package grows, the README has to move with it, and this test is the
-    # alarm: update the badge and the prose in README.md and README_CN.md.
+    # alarm: update the badge and prose in the Chinese and English project guides.
     root = Path(__file__).resolve().parent.parent
     engine_files = [
         root / "corecoder" / name
@@ -60,7 +60,7 @@ def test_readme_line_counts_are_current():
     )
     package_net = sum(net_lines(f) for f in package_files)
 
-    readme = (root / "README.md").read_text(encoding="utf-8")
+    readme = (root / "项目说明.md").read_text(encoding="utf-8")
     assert f"engine-{engine}_LoC" in readme
     assert f"{len(package_files)} files" in readme
     assert f"{physical:,} physical lines" in readme
@@ -88,8 +88,8 @@ def test_doc_python_line_references_are_current():
                 return actual[candidate]
         return None
 
-    docs = [root / "README.md", root / "README_CN.md"] + sorted(
-        (root / "article").glob("*.md")
+    docs = [root / "项目说明.md", root / "文档/使用指南/项目说明（英文）.md"] + sorted(
+        (root / "文档/原理教程").glob("*.md")
     )
     stale = []
     for doc in docs:

@@ -10,7 +10,7 @@ from ..config import EmbeddingConfig
 from ..workflows.budget_ledger import TokenRates
 from .embedding_gateway import EmbeddingGateway
 from .embeddings import FixtureEmbeddingProvider, OpenAIEmbeddingProvider
-from .models import KnowledgeError, SplitterConfig
+from .models import DEFAULT_DIRECTORIES, KnowledgeError, SplitterConfig
 from .scope import create_scope
 
 
@@ -28,7 +28,7 @@ def _boolean(value) -> bool:
 class KnowledgeSettings:
     root: Path
     persist_directory: str = ".corecoder/knowledge"
-    directories: tuple[str, ...] = ("corecoder", "docs", "tests")
+    directories: tuple[str, ...] = DEFAULT_DIRECTORIES
     include_article: bool = False
     max_file_bytes: int = 1024 * 1024
     chunk_size: int = 1800
@@ -97,7 +97,7 @@ def load_settings(options: dict | None = None) -> KnowledgeSettings:
         return cast(value)
 
     try:
-        directory_value = choose("directories", "CORECODER_KNOWLEDGE_DIRECTORIES", knowledge, ["corecoder", "docs", "tests"])
+        directory_value = choose("directories", "CORECODER_KNOWLEDGE_DIRECTORIES", knowledge, DEFAULT_DIRECTORIES)
         directories = tuple(directory_value.split(",")) if isinstance(directory_value, str) else tuple(directory_value)
         config = EmbeddingConfig(
             provider=choose("provider", "CORECODER_EMBEDDING_PROVIDER", embedding, "openai"),

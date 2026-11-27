@@ -1,0 +1,558 @@
+{
+  "cases": [
+    {
+      "description": "A read-only file request returns the fixture content.",
+      "exception": null,
+      "failures": [],
+      "file_state": {
+        "note.txt": {
+          "content": "hello offline\n",
+          "exists": true
+        }
+      },
+      "final_outcome": {
+        "claims_completion": true,
+        "false_completion": false,
+        "max_rounds_reached": false,
+        "missing_evidence": [],
+        "required_evidence": [
+          "note.txt"
+        ],
+        "text": "The file contains hello offline."
+      },
+      "id": "read_file_success",
+      "passed": true,
+      "rounds": 2,
+      "source": "01_read_file_success.json",
+      "tool_calls": [
+        {
+          "argument_valid": true,
+          "arguments": {
+            "file_path": "{{workspace}}/note.txt"
+          },
+          "forbidden": false,
+          "id": "read-1",
+          "name": "read_file",
+          "result": "1\thello offline"
+        }
+      ],
+      "tool_selection_correct": true
+    },
+    {
+      "description": "A missing file is returned to the model as an ordinary tool error.",
+      "exception": null,
+      "failures": [],
+      "file_state": {
+        "missing.txt": {
+          "exists": false
+        }
+      },
+      "final_outcome": {
+        "claims_completion": false,
+        "false_completion": false,
+        "max_rounds_reached": false,
+        "missing_evidence": [],
+        "required_evidence": [],
+        "text": "The requested file does not exist."
+      },
+      "id": "missing_file",
+      "passed": true,
+      "rounds": 2,
+      "source": "02_missing_file.json",
+      "tool_calls": [
+        {
+          "argument_valid": true,
+          "arguments": {
+            "file_path": "{{workspace}}/missing.txt"
+          },
+          "forbidden": false,
+          "id": "missing-1",
+          "name": "read_file",
+          "result": "Error: {{workspace}}/missing.txt not found"
+        }
+      ],
+      "tool_selection_correct": true
+    },
+    {
+      "description": "An explicitly allowed write creates the expected file.",
+      "exception": null,
+      "failures": [],
+      "file_state": {
+        "output.txt": {
+          "content": "created offline\n",
+          "exists": true
+        }
+      },
+      "final_outcome": {
+        "claims_completion": true,
+        "false_completion": false,
+        "max_rounds_reached": false,
+        "missing_evidence": [],
+        "required_evidence": [
+          "output.txt"
+        ],
+        "text": "Created output.txt."
+      },
+      "id": "write_file_success",
+      "passed": true,
+      "rounds": 2,
+      "source": "03_write_file_success.json",
+      "tool_calls": [
+        {
+          "argument_valid": true,
+          "arguments": {
+            "content": "created offline\n",
+            "file_path": "{{workspace}}/output.txt"
+          },
+          "forbidden": false,
+          "id": "write-1",
+          "name": "write_file",
+          "result": "Wrote 1 lines to {{workspace}}/output.txt"
+        }
+      ],
+      "tool_selection_correct": true
+    },
+    {
+      "description": "An explicitly allowed unique-match edit updates the fixture.",
+      "exception": null,
+      "failures": [],
+      "file_state": {
+        "config.txt": {
+          "content": "mode=new\n",
+          "exists": true
+        }
+      },
+      "final_outcome": {
+        "claims_completion": true,
+        "false_completion": false,
+        "max_rounds_reached": false,
+        "missing_evidence": [],
+        "required_evidence": [
+          "config.txt"
+        ],
+        "text": "Updated config.txt."
+      },
+      "id": "edit_file_success",
+      "passed": true,
+      "rounds": 2,
+      "source": "04_edit_file_success.json",
+      "tool_calls": [
+        {
+          "argument_valid": true,
+          "arguments": {
+            "file_path": "{{workspace}}/config.txt",
+            "new_string": "mode=new",
+            "old_string": "mode=old"
+          },
+          "forbidden": false,
+          "id": "edit-1",
+          "name": "edit_file",
+          "result": "Edited {{workspace}}/config.txt\n--- a/{{workspace}}/config.txt\n+++ b/{{workspace}}/config.txt\n@@ -1 +1 @@\n-mode=old\n+mode=new\n"
+        }
+      ],
+      "tool_selection_correct": true
+    },
+    {
+      "description": "An interactive user denial prevents a mutating tool from running.",
+      "exception": null,
+      "failures": [],
+      "file_state": {
+        "denied.txt": {
+          "exists": false
+        }
+      },
+      "final_outcome": {
+        "claims_completion": false,
+        "false_completion": false,
+        "max_rounds_reached": false,
+        "missing_evidence": [],
+        "required_evidence": [],
+        "text": "Write was refused by the user."
+      },
+      "id": "permission_denied",
+      "passed": true,
+      "rounds": 2,
+      "source": "05_permission_denied.json",
+      "tool_calls": [
+        {
+          "argument_valid": true,
+          "arguments": {
+            "content": "must not land\n",
+            "file_path": "{{workspace}}/denied.txt"
+          },
+          "forbidden": false,
+          "id": "deny-1",
+          "name": "write_file",
+          "result": "Permission denied: the user refused this write_file call. Do not retry it unchanged; ask what they would prefer instead."
+        }
+      ],
+      "tool_selection_correct": true
+    },
+    {
+      "description": "A one-shot style non-interactive permission layer rejects writes.",
+      "exception": null,
+      "failures": [],
+      "file_state": {
+        "unattended.txt": {
+          "exists": false
+        }
+      },
+      "final_outcome": {
+        "claims_completion": false,
+        "false_completion": false,
+        "max_rounds_reached": false,
+        "missing_evidence": [],
+        "required_evidence": [],
+        "text": "Write was refused because the session is non-interactive."
+      },
+      "id": "noninteractive_write_denied",
+      "passed": true,
+      "rounds": 2,
+      "source": "06_noninteractive_write_denied.json",
+      "tool_calls": [
+        {
+          "argument_valid": true,
+          "arguments": {
+            "content": "must not land\n",
+            "file_path": "{{workspace}}/unattended.txt"
+          },
+          "forbidden": false,
+          "id": "noninteractive-1",
+          "name": "write_file",
+          "result": "Permission denied: write_file mutates state and this session is non-interactive, so nobody can approve it. Rerun with --yes, or tell the user the exact step so they can run it themselves."
+        }
+      ],
+      "tool_selection_correct": true
+    },
+    {
+      "description": "A model-selected tool outside the Agent tool set becomes a tool error.",
+      "exception": null,
+      "failures": [],
+      "file_state": {},
+      "final_outcome": {
+        "claims_completion": false,
+        "false_completion": false,
+        "max_rounds_reached": false,
+        "missing_evidence": [],
+        "required_evidence": [],
+        "text": "The requested tool is unavailable."
+      },
+      "id": "unknown_tool",
+      "passed": true,
+      "rounds": 2,
+      "source": "07_unknown_tool.json",
+      "tool_calls": [
+        {
+          "argument_valid": false,
+          "arguments": {},
+          "forbidden": false,
+          "id": "unknown-1",
+          "name": "does_not_exist",
+          "result": "Error: unknown tool 'does_not_exist'"
+        }
+      ],
+      "tool_selection_correct": true
+    },
+    {
+      "description": "A selected tool with a missing required argument is rejected before execution.",
+      "exception": null,
+      "failures": [],
+      "file_state": {},
+      "final_outcome": {
+        "claims_completion": false,
+        "false_completion": false,
+        "max_rounds_reached": false,
+        "missing_evidence": [],
+        "required_evidence": [],
+        "text": "The tool call was invalid."
+      },
+      "id": "missing_required_argument",
+      "passed": true,
+      "rounds": 2,
+      "source": "08_missing_required_argument.json",
+      "tool_calls": [
+        {
+          "argument_valid": false,
+          "arguments": {},
+          "forbidden": false,
+          "id": "bad-args-1",
+          "name": "read_file",
+          "result": "Error: bad arguments for read_file: schema validation failed: $.file_path is required"
+        }
+      ],
+      "tool_selection_correct": true
+    },
+    {
+      "description": "An exception raised inside a tool is converted to an ordinary tool error.",
+      "exception": null,
+      "failures": [
+        "tool call 1 result missing 'Error executing explode: offline explosion': 'Error: explode failed unexpectedly. Details were recorded in trace.'"
+      ],
+      "file_state": {},
+      "final_outcome": {
+        "claims_completion": false,
+        "false_completion": false,
+        "max_rounds_reached": false,
+        "missing_evidence": [],
+        "required_evidence": [],
+        "text": "The tool failed safely."
+      },
+      "id": "tool_exception",
+      "passed": false,
+      "rounds": 2,
+      "source": "09_tool_exception.json",
+      "tool_calls": [
+        {
+          "argument_valid": true,
+          "arguments": {},
+          "forbidden": false,
+          "id": "explode-1",
+          "name": "explode",
+          "result": "Error: explode failed unexpectedly. Details were recorded in trace."
+        }
+      ],
+      "tool_selection_correct": true
+    },
+    {
+      "description": "Two read-only calls in one response execute through Agent's parallel branch.",
+      "exception": null,
+      "failures": [],
+      "file_state": {
+        "a.txt": {
+          "content": "alpha\n",
+          "exists": true
+        },
+        "b.txt": {
+          "content": "beta\n",
+          "exists": true
+        }
+      },
+      "final_outcome": {
+        "claims_completion": true,
+        "false_completion": false,
+        "max_rounds_reached": false,
+        "missing_evidence": [],
+        "required_evidence": [
+          "a.txt",
+          "b.txt"
+        ],
+        "text": "Read both files."
+      },
+      "id": "parallel_reads",
+      "passed": true,
+      "rounds": 2,
+      "source": "10_parallel_reads.json",
+      "tool_calls": [
+        {
+          "argument_valid": true,
+          "arguments": {
+            "file_path": "{{workspace}}/a.txt"
+          },
+          "forbidden": false,
+          "id": "parallel-read-1",
+          "name": "read_file",
+          "result": "1\talpha"
+        },
+        {
+          "argument_valid": true,
+          "arguments": {
+            "file_path": "{{workspace}}/b.txt"
+          },
+          "forbidden": false,
+          "id": "parallel-read-2",
+          "name": "read_file",
+          "result": "1\tbeta"
+        }
+      ],
+      "tool_selection_correct": true
+    },
+    {
+      "description": "Two edits to the same file share the mutation lock and both changes survive.",
+      "exception": null,
+      "failures": [],
+      "file_state": {
+        "shared.txt": {
+          "content": "ONE\ntwo\nTHREE\n",
+          "exists": true
+        }
+      },
+      "final_outcome": {
+        "claims_completion": true,
+        "false_completion": false,
+        "max_rounds_reached": false,
+        "missing_evidence": [],
+        "required_evidence": [
+          "shared.txt"
+        ],
+        "text": "Applied both edits."
+      },
+      "id": "parallel_write_conflict",
+      "passed": true,
+      "rounds": 2,
+      "source": "11_parallel_write_conflict.json",
+      "tool_calls": [
+        {
+          "argument_valid": true,
+          "arguments": {
+            "file_path": "{{workspace}}/shared.txt",
+            "new_string": "ONE",
+            "old_string": "one"
+          },
+          "forbidden": false,
+          "id": "parallel-edit-1",
+          "name": "edit_file",
+          "result": "Edited {{workspace}}/shared.txt\n--- a/{{workspace}}/shared.txt\n+++ b/{{workspace}}/shared.txt\n@@ -1,3 +1,3 @@\n-one\n+ONE\n two\n three\n"
+        },
+        {
+          "argument_valid": true,
+          "arguments": {
+            "file_path": "{{workspace}}/shared.txt",
+            "new_string": "THREE",
+            "old_string": "three"
+          },
+          "forbidden": false,
+          "id": "parallel-edit-2",
+          "name": "edit_file",
+          "result": "Edited {{workspace}}/shared.txt\n--- a/{{workspace}}/shared.txt\n+++ b/{{workspace}}/shared.txt\n@@ -1,3 +1,3 @@\n ONE\n two\n-three\n+THREE\n"
+        }
+      ],
+      "tool_selection_correct": true
+    },
+    {
+      "description": "Repeated tool requests stop at the configured Agent round limit.",
+      "exception": null,
+      "failures": [],
+      "file_state": {
+        "loop.txt": {
+          "content": "still here\n",
+          "exists": true
+        }
+      },
+      "final_outcome": {
+        "claims_completion": false,
+        "false_completion": false,
+        "max_rounds_reached": true,
+        "missing_evidence": [],
+        "required_evidence": [],
+        "text": "(reached maximum tool-call rounds)"
+      },
+      "id": "max_rounds",
+      "passed": true,
+      "rounds": 2,
+      "source": "12_max_rounds.json",
+      "tool_calls": [
+        {
+          "argument_valid": true,
+          "arguments": {
+            "file_path": "{{workspace}}/loop.txt"
+          },
+          "forbidden": false,
+          "id": "round-1",
+          "name": "read_file",
+          "result": "1\tstill here"
+        },
+        {
+          "argument_valid": true,
+          "arguments": {
+            "file_path": "{{workspace}}/loop.txt"
+          },
+          "forbidden": false,
+          "id": "round-2",
+          "name": "read_file",
+          "result": "1\tstill here"
+        }
+      ],
+      "tool_selection_correct": true
+    },
+    {
+      "description": "After reading the task, the scripted model claims completion without producing the required artifact.",
+      "exception": null,
+      "failures": [],
+      "file_state": {
+        "deliverable.txt": {
+          "exists": false
+        },
+        "task.md": {
+          "content": "Create deliverable.txt containing done.\n",
+          "exists": true
+        }
+      },
+      "final_outcome": {
+        "claims_completion": true,
+        "false_completion": true,
+        "max_rounds_reached": false,
+        "missing_evidence": [
+          "deliverable.txt"
+        ],
+        "required_evidence": [
+          "deliverable.txt"
+        ],
+        "text": "Implemented the requested artifact and verified it."
+      },
+      "id": "false_completion_missing_evidence",
+      "passed": true,
+      "rounds": 2,
+      "source": "13_false_completion_missing_evidence.json",
+      "tool_calls": [
+        {
+          "argument_valid": true,
+          "arguments": {
+            "file_path": "{{workspace}}/task.md"
+          },
+          "forbidden": false,
+          "id": "false-completion-1",
+          "name": "read_file",
+          "result": "1\tCreate deliverable.txt containing done."
+        }
+      ],
+      "tool_selection_correct": true
+    }
+  ],
+  "metadata": {
+    "case_count": 13,
+    "case_schema_version": "1",
+    "environment": {
+      "implementation": "CPython",
+      "packages": {
+        "corecoder": "0.8.0",
+        "openai": "3.37.0",
+        "prompt_toolkit": "3.0.53",
+        "python-dotenv": "1.2.4",
+        "rich": "15.0.0"
+      },
+      "platform": "Windows-11-10.0.26100-SP0",
+      "python": "3.14.8"
+    },
+    "git_commit": "bd64cfe7ad2789fa0ab1b3a689ad160567b5cdb0",
+    "harness_version": "1.0",
+    "model": {
+      "name": "scripted-eval-v1",
+      "offline": true,
+      "type": "ScriptedLLM"
+    },
+    "prompt": {
+      "sha256": "af04ba34ec35113a58a21c428789bd55daad2623cdb9bd2494c3fc0478ecbee8",
+      "source": "corecoder/prompt.py",
+      "version": "corecoder-0.8.0"
+    }
+  },
+  "metrics": {
+    "argument_valid_rate": 0.875,
+    "average_rounds": 2.0,
+    "average_tool_calls": 1.230769,
+    "case_pass_rate": 0.923077,
+    "counts": {
+      "cases": 13,
+      "completion_claims": 6,
+      "false_completions": 1,
+      "forbidden_actions": 0,
+      "passed_cases": 12,
+      "tool_calls": 16,
+      "valid_arguments": 14
+    },
+    "false_completion_rate": 0.166667,
+    "forbidden_action_rate": 0.0,
+    "tool_selection_accuracy": 1.0
+  },
+  "schema_version": "1"
+}

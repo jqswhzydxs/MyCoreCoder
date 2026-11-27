@@ -8,19 +8,19 @@ import socket
 import stat
 from pathlib import Path
 
-from .models import KnowledgeError, ProjectScope, digest, relative_path
+from .models import DEFAULT_DIRECTORIES, KnowledgeError, ProjectScope, digest, relative_path
 
 
 def create_scope(root: str | Path, *, data_root: str | Path | None = None,
-                 directories: tuple[str, ...] = ("corecoder", "docs", "tests"), include_article: bool = False) -> ProjectScope:
+                 directories: tuple[str, ...] = DEFAULT_DIRECTORIES, include_article: bool = False) -> ProjectScope:
     try:
         canonical = Path(root).expanduser().resolve(strict=True)
     except (OSError, RuntimeError):
         raise KnowledgeError("configuration_error", "project root is not accessible") from None
     if not canonical.is_dir():
         raise KnowledgeError("configuration_error", "project root must be a directory")
-    if include_article and "article" not in directories:
-        directories = (*directories, "article")
+    if include_article:
+        directories = tuple(dict.fromkeys((*directories, "article", "文档/原理教程")))
     storage = Path(data_root).expanduser() if data_root else canonical / ".corecoder/knowledge"
     if not storage.is_absolute():
         storage = canonical / storage

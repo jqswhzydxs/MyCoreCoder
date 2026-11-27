@@ -32,6 +32,7 @@ from corecoder.permissions import Permission
 from corecoder.tools import BashTool, WriteFileTool
 from corecoder.tools.base import Tool
 from corecoder.trace import MemoryTraceSink
+from evals.report import markdown_report_path
 
 ROOT = Path(__file__).resolve().parents[1]
 CASES_PATH = ROOT / "evals" / "cases" / "steerable_runtime.json"
@@ -834,7 +835,7 @@ def run() -> dict[str, Any]:
         lines.append(
             f"| {name} | {gate['actual']} | {gate['expected']} | {gate['passed']} |"
         )
-    (RESULTS_DIR / "steering_eval.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    markdown_report_path(RESULTS_DIR / "steering_eval.json").write_text("\n".join(lines) + "\n", encoding="utf-8")
     return report
 
 

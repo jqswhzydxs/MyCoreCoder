@@ -16,6 +16,7 @@ from corecoder.llm import LLMResponse
 from corecoder.memory.models import MemoryError, SourceAuthority
 from corecoder.memory.service import MemoryService
 from corecoder.memory.store import MemoryStore
+from evals.report import markdown_report_path
 
 ROOT = Path(__file__).resolve().parents[1]
 CASES = ROOT / "evals/cases/memory/sequences.json"
@@ -173,7 +174,7 @@ def main(argv=None) -> int:
     for mode, result in report["results"].items():
         lines.append(f"| {mode} | {result['exact_match_count']}/{result['recall_checks']} | {result['necessary_constraint_recall']} | "
                      f"{result['recall_precision']} | {result['deleted_residual']} | {result['scope_returns']} |")
-    args.output.with_suffix(".md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    markdown_report_path(args.output).write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
     result = report["results"]["on"]
     return int(result["false_positive"] != 0 or result["false_negative"] != 0

@@ -6,7 +6,7 @@ build-backend = "hatchling.build"
 name = "corecoder"
 version = "0.8.0"
 description = "Offline-first reliability engineering fork of upstream CoreCoder, a minimal AI coding agent"
-readme = "README.md"
+readme = "项目说明.md"
 license = "MIT"
 requires-python = ">=3.10"
 authors = [

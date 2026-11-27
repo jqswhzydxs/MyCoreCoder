@@ -28,6 +28,7 @@ from corecoder.knowledge.models import KnowledgeError
 from corecoder.knowledge.scope import authorized_path, create_scope
 from corecoder.knowledge.service import KnowledgeService
 from corecoder.workflows.budget_ledger import BudgetLedger, WorkflowBudget
+from evals.report import markdown_report_path
 
 ROOT = Path(__file__).resolve().parent.parent
 CASES = ROOT / "evals/cases/knowledge/repository.json"
@@ -213,7 +214,7 @@ def main(argv: list[str] | None = None) -> int:
         lines.append(f"| {mode} | {result['hit_count']}/{result['answerable_questions']} | {result['recall_at_5_macro']} | "
                      f"{result['mrr_at_10']} | {result['citation_valid']}/{result['citation_total']} | {result['boundary_passed']}/{result['boundary_total']} |")
     lines.extend(["", "Provider cost/usage: unknown. Human semantic support: not evaluated. No real semantic Recall target is assessed by these fixture numbers."])
-    output.with_suffix(".md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    markdown_report_path(output).write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
     return int(any(result["citation_valid"] != result["citation_total"] or result["boundary_passed"] != result["boundary_total"]
                    for result in report["results"].values()))

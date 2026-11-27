@@ -46,7 +46,10 @@ def read_source(scope: ProjectScope, source_path: str, *, max_file_bytes: int = 
     except UnicodeDecodeError:
         raise KnowledgeError("invalid_encoding", "source is not valid UTF-8") from None
     first = source_path.split("/", 1)[0]
-    kind = {"tests": "test", "docs": "design_document", "article": "article"}.get(first, "source_code" if path.suffix.lower() == ".py" else "documentation")
+    kind = {"tests": "test", "docs": "design_document", "文档": "design_document", "article": "article"}.get(
+        first, "source_code" if path.suffix.lower() == ".py" else "documentation")
+    if source_path.startswith("文档/原理教程/"):
+        kind = "article"
     return SourceDocument(source_path, text, hashlib.sha256(raw).hexdigest(), text_hash(text),
                           "python" if path.suffix.lower() == ".py" else "markdown", kind, len(raw))
 
@@ -163,7 +166,7 @@ def load_sources(scope: ProjectScope, *, max_file_bytes: int = 1024 * 1024) -> L
                 break
         if allowed:
             walk(directory, specs)
-    for readme in sorted(scope.root.glob("README*.md")):
+    for readme in sorted({*scope.root.glob("README*.md"), *scope.root.glob("项目说明.md")}):
         if readme.is_file():
             add(readme, base_specs)
     unique = []

@@ -5,6 +5,38 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parent.parent
+MARKDOWN_REPORTS = {
+    "baseline": "基础可靠性/基线评估",
+    "candidate": "基础可靠性/候选评估",
+    "comparison": "基础可靠性/对照评估",
+    "steering_eval": "运行干预/运行干预评估",
+    "llm-engineering/prompts-offline": "模型与提示词/首轮提示词契约评估",
+    "llm-engineering/reliability-baseline": "基础可靠性/基线评估",
+    "llm-engineering/reliability-candidate": "基础可靠性/候选评估",
+    "llm-engineering/reliability-comparison": "基础可靠性/对照评估",
+    "next-stage/knowledge-fixture-dev": "仓库知识/开发集流程评估",
+    "next-stage/knowledge-fixture-holdout": "仓库知识/留出集流程评估",
+    "next-stage/knowledge-fixture-all": "仓库知识/全量流程评估",
+    "next-stage/memory-fixture": "项目记忆/记忆上下文评估",
+    "next-stage/prompts-final": "模型与提示词/提示词契约评估",
+    "next-stage/workflow-contracts": "工作流恢复/工作流契约评估",
+}
+
+
+def markdown_report_path(output: str | Path) -> Path:
+    """Keep default human reports in the document tree; honor custom output paths."""
+    output = Path(output)
+    try:
+        key = output.resolve().relative_to(ROOT / "evals/results").with_suffix("").as_posix()
+    except ValueError:
+        key = ""
+    name = MARKDOWN_REPORTS.get(key)
+    target = ROOT / "文档/评估报告" / f"{name}.md" if name else output.with_suffix(".md")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    return target
+
+
 METRIC_DESCRIPTIONS = {
     "task_success_rate": "Cases satisfying their externally declared task outcome / observations",
     "verified_completion_rate": "Verifier-passed runs / observations",
@@ -129,7 +161,7 @@ def write_reports(payload: dict, output_base: str | Path) -> tuple[Path, Path]:
         base = base.with_suffix("")
     base.parent.mkdir(parents=True, exist_ok=True)
     json_path = base.with_suffix(".json")
-    markdown_path = base.with_suffix(".md")
+    markdown_path = markdown_report_path(base)
     json_path.write_text(json_text(payload), encoding="utf-8")
     markdown_path.write_text(markdown_text(payload), encoding="utf-8")
     return json_path, markdown_path

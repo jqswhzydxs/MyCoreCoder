@@ -15,6 +15,8 @@ import xml.etree.ElementTree as ET
 from importlib.metadata import version
 from pathlib import Path
 
+from evals.report import markdown_report_path
+
 ROOT = Path(__file__).resolve().parents[1]
 CASES = ROOT / "evals/cases/workflows/recovery.json"
 
@@ -63,7 +65,7 @@ def main(argv=None):
              f"Passed: {report['passed']}/{report['total']}; pytest exit: {report['pytest_exit_code']}", "",
              "| Scenario | Passed |", "|---|---|"]
     lines.extend(f"| {case['id']} | {case['passed']} |" for case in report["cases"])
-    args.output.with_suffix(".md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    markdown_report_path(args.output).write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
     return int(report["pytest_exit_code"] != 0 or report["passed"] != report["total"])
 

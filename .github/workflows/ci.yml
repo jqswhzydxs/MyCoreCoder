@@ -4,11 +4,11 @@ on:
   push:
     branches: [main]
     paths-ignore:
-      - "article/**"
+      - "文档/原理教程/**"
   pull_request:
     branches: [main]
     paths-ignore:
-      - "article/**"
+      - "文档/原理教程/**"
 
 jobs:
   test:
@@ -35,7 +35,7 @@ jobs:
         run: python -m pytest tests --ignore=tests/test_live_smoke.py -q
 
       - name: Compile
-        run: python -m compileall -q corecoder evals tests
+        run: python -m compileall -q corecoder evals tests scripts
 
   package:
     runs-on: ubuntu-latest
@@ -97,7 +97,7 @@ jobs:
         run: python -m pip install -U pip ruff
 
       - name: Ruff check
-        run: ruff check corecoder tests examples evals
+        run: ruff check corecoder tests examples evals scripts
 
   graph-workflows:
     runs-on: ${{ matrix.os }}
@@ -172,6 +172,11 @@ jobs:
       - name: Validate checked-in README benchmark evidence
         run: python -m evals.readme_benchmark --check
 
+      - name: Validate documentation structure
+        run: |
+          python scripts/check_workspace_docs.py
+          python scripts/update_doc_metrics.py
+
       - name: Generate matched baseline and candidate
         run: |
           python -m evals.runner --suite all --variant baseline
@@ -185,4 +190,6 @@ jobs:
         uses: actions/upload-artifact@v6
         with:
           name: offline-eval-comparison
-          path: evals/results/
+          path: |
+            evals/results/
+            文档/评估报告/

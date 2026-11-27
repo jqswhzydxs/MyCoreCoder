@@ -1,0 +1,19 @@
+{
+  "验证日期": "2026-11-26",
+  "源码包": true,
+  "wheel": true,
+  "包元数据检查": true,
+  "源码包包含中文文档与维护脚本": true,
+  "源码包排除临时缓存与密钥配置": true,
+  "wheel包含8个提示词模板": true,
+  "产物": {
+    "corecoder-0.8.0-py3-none-any.whl": {
+      "路径": "C:\\Users\\asus\\AppData\\Local\\Temp\\CoreCoder-最终目录治理打包-20261126\\corecoder-0.8.0-py3-none-any.whl",
+      "SHA256": "28e68e165d8a20849fd14b433bf53a03ffb4a29b5ba8e74c984562104c5aa6f2"
+    },
+    "corecoder-0.8.0.tar.gz": {
+      "路径": "C:\\Users\\asus\\AppData\\Local\\Temp\\CoreCoder-最终目录治理打包-20261126\\corecoder-0.8.0.tar.gz",
+      "SHA256": "68b61038aa21d5b47cef7a348a5d96e902257a12548b964ab5123ceec613bd7d"
+    }
+  }
+}

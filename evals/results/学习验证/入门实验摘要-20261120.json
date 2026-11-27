@@ -1,0 +1,42 @@
+{
+  "python": "3.14.8",
+  "lab": "D:\\桌面\\agent\\CoreCoder\\.tmp\\corecoder-beginner-verification\\lab-158dc4b024",
+  "runs": [
+    {
+      "name": "lexical-index",
+      "exit_code": 0
+    },
+    {
+      "name": "lexical-index-again",
+      "exit_code": 0
+    },
+    {
+      "name": "lexical-search",
+      "exit_code": 0
+    },
+    {
+      "name": "offline-answer",
+      "exit_code": 0
+    },
+    {
+      "name": "memory-remember",
+      "exit_code": 0
+    },
+    {
+      "name": "memory-list",
+      "exit_code": 0
+    },
+    {
+      "name": "memory-forget",
+      "exit_code": 0
+    },
+    {
+      "name": "memory-replay",
+      "exit_code": 0
+    },
+    {
+      "name": "reliablecoder-demo",
+      "exit_code": 0
+    }
+  ]
+}

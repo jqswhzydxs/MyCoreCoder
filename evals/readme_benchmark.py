@@ -11,7 +11,7 @@ from .compare import compare_payloads, load_report
 ROOT = Path(__file__).resolve().parent.parent
 RESULTS = ROOT / "evals" / "results"
 GATES = ROOT / "evals" / "gates.json"
-README_PATHS = (ROOT / "README.md", ROOT / "README_CN.md")
+README_PATHS = (ROOT / "项目说明.md", ROOT / "文档/使用指南/项目说明（英文）.md")
 START = "<!-- eval-benchmark:start -->"
 END = "<!-- eval-benchmark:end -->"
 

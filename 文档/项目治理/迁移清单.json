@@ -1,0 +1,676 @@
+{
+  "整理日期": "2026-11-25",
+  "路径基准": "原路径相对工作区；新路径相对 CoreCoder 项目根目录",
+  "记录": [
+    {
+      "原路径": "CoreCoder/README_CN.md",
+      "新路径": "项目说明.md",
+      "原文件字节数": 16452,
+      "原文件SHA256": "566d29277ebb926bf9479c54effe3295635114cacd4243ca2605ce8287e08ba1",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/README.md",
+      "新路径": "文档/使用指南/项目说明（英文）.md",
+      "原文件字节数": 6180,
+      "原文件SHA256": "d3d7a36eb8652635244035c0e1023bc48182de67ce420c6870f7b2f7618ac9a4",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/CHANGELOG.md",
+      "新路径": "文档/开发维护/版本变更与发布说明.md",
+      "原文件字节数": 3858,
+      "原文件SHA256": "8bf7b9a43e845e5da218ce8ef8feaab0a7b0587695f5686bf2b7ca6b038cd510",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "CoreCoder/RELEASE_NOTES.md",
+      "新路径": "文档/开发维护/版本变更与发布说明.md",
+      "原文件字节数": 1830,
+      "原文件SHA256": "9e8738d783f78cb1f6de275cf15eccae8ea51f7ee4d0e8e8cd5723101d689913",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "CoreCoder/CONTRIBUTING.md",
+      "新路径": "文档/开发维护/贡献指南.md",
+      "原文件字节数": 2610,
+      "原文件SHA256": "7dcf2aa84756fb2a3e2cfadb0869633f00f50b44c72436712242b49d1c10b23b",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/requirements/README.md",
+      "新路径": "文档/开发维护/依赖环境快照说明.md",
+      "原文件字节数": 2199,
+      "原文件SHA256": "483da62e3360d64415a9b6ef953293e46f36f081aaceec8e2babd6f1adfa9ba2",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/examples/mcp_filesystem.md",
+      "新路径": "文档/使用指南/文件系统接入配置.md",
+      "原文件字节数": 1568,
+      "原文件SHA256": "c1dab9974877c7ce7848e732d1d40979f100bb015a09630e5b8160d9a458c2a0",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "导学-CoreCoder.md",
+      "新路径": "文档/学习教程/项目导学与知识地图.md",
+      "原文件字节数": 15906,
+      "原文件SHA256": "eb5426f2ca690afaa2662504e7ca410b2f2eeb7b08c7dafdae9de0b317694716",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "简历-CoreCoder.md",
+      "新路径": "文档/面试求职/简历正文与量化写作.md",
+      "原文件字节数": 3273,
+      "原文件SHA256": "fe30a11ec90cbf820d63ecf1fa69703a9df508a55671877426392cdea0bc31d4",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "简历-CoreCoder-量化示例.md",
+      "新路径": "文档/面试求职/简历正文与量化写作.md",
+      "原文件字节数": 2846,
+      "原文件SHA256": "c8f48486c306deaae5a210e1134485f98dd6779bdba2473352bdc15ce980503d",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "面经-CoreCoder.md",
+      "新路径": "文档/面试求职/可靠性工程面试题.md",
+      "原文件字节数": 45603,
+      "原文件SHA256": "00c8df26cbe4b9129db15c8a592c3a893e27cd671f81588fa836b7714b47be5b",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "docs/learning/CoreCoder-Agent-Java-Backend-Interview.md",
+      "新路径": "文档/面试求职/项目详解与后端迁移方案.md",
+      "原文件字节数": 46246,
+      "原文件SHA256": "abbf77e0df82bfbe186f13379023e1fcca3d1547f3e8b3f36e725304d9146b33",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "docs/learning/CoreCoder-Interview-Talking-Points.md",
+      "新路径": "文档/面试求职/项目讲解与面试速记.md",
+      "原文件字节数": 21485,
+      "原文件SHA256": "fa69aff54762ff323368fb5e41868b896489db1ab9180a34d2b031a27755c494",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder简历深挖/CoreCoder-职责深挖.md",
+      "新路径": "文档/面试求职/职责与指标证据.md",
+      "原文件字节数": 6677,
+      "原文件SHA256": "cbf520867cb3958064425200c2452d9b84d5a3010cfb87c84252572dcad4c5ab",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "CoreCoder简历深挖/指标证据清单.md",
+      "新路径": "文档/面试求职/职责与指标证据.md",
+      "原文件字节数": 39256,
+      "原文件SHA256": "0a23a50f29eefa098ef15d1c215dd1d6b4fd9a4f65b8570b23e9cdb7b3b8b756",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "CoreCoder简历深挖/tutorial.md",
+      "新路径": "文档/学习教程/进阶课程大纲与源码核验.md",
+      "原文件字节数": 86850,
+      "原文件SHA256": "c851a8b84a616b50a8e116f9de8ef9b41309dd51fd3744761f5d36426112ff06",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder简历深挖/practice.md",
+      "新路径": "文档/学习教程/课程练习与学习进度.md",
+      "原文件字节数": 915,
+      "原文件SHA256": "39823fc5bf30440a110e6ec4808a0525d4ad51299f7474ffe4a17143013fe217",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder简历深挖/初学者学习指南.md",
+      "新路径": "文档/学习教程/初学者/学习指南.md",
+      "原文件字节数": 7446,
+      "原文件SHA256": "14d7ce8347aec7aa24781f43447db23ac5645c93114c68960da363c51262fdec",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder简历深挖/初学者教程/01-一次任务如何完成.md",
+      "新路径": "文档/学习教程/初学者/01-一次任务如何完成.md",
+      "原文件字节数": 9020,
+      "原文件SHA256": "f9f2b3a31b00bd2a4c57c4f1e7006bdbf5440ca79fed58518c43b1fdaddd853e",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder简历深挖/初学者教程/02-模型调用和输出检查.md",
+      "新路径": "文档/学习教程/初学者/02-模型调用和输出检查.md",
+      "原文件字节数": 8718,
+      "原文件SHA256": "3a69fcb71a13c5d2a90e0dc0715eae148ff66d3826e8b665a266e3e5e7cec352",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder简历深挖/初学者教程/03-仓库索引和混合检索.md",
+      "新路径": "文档/学习教程/初学者/03-仓库索引和混合检索.md",
+      "原文件字节数": 8997,
+      "原文件SHA256": "d530d7a3ffc17062123d690b561b02f02e22be0e6dfa86a46f763559f06250ca",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder简历深挖/初学者教程/04-有来源的仓库问答.md",
+      "新路径": "文档/学习教程/初学者/04-有来源的仓库问答.md",
+      "原文件字节数": 8129,
+      "原文件SHA256": "56ddae82eef1013ecb814b3a49afae7a30f971b132d8ce81d94b1f4decffc330",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder简历深挖/初学者教程/05-跨会话的项目记忆.md",
+      "新路径": "文档/学习教程/初学者/05-跨会话的项目记忆.md",
+      "原文件字节数": 6314,
+      "原文件SHA256": "019c12391cfc41b6b28229231f0558a0f9b5f2802b7c0faa0831dbb1cb65e4c7",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder简历深挖/初学者教程/06-任务中断后如何继续.md",
+      "新路径": "文档/学习教程/初学者/06-任务中断后如何继续.md",
+      "原文件字节数": 7762,
+      "原文件SHA256": "77c8785db5142775d38f3bcfe20db52f2031697f5b14a0eeb689de3a95efcfc3",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder简历深挖/初学者教程/07-动手运行和排查问题.md",
+      "新路径": "文档/学习教程/初学者/07-动手运行和排查问题.md",
+      "原文件字节数": 9779,
+      "原文件SHA256": "f02f90ae7d165908c2e2aa2c2eb92011b5c4cce323636dfa9a2c92a97648bf57",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder简历深挖/初学者教程/08-自测答案和项目复述.md",
+      "新路径": "文档/学习教程/初学者/08-自测答案和项目复述.md",
+      "原文件字节数": 10454,
+      "原文件SHA256": "11aa0c7a78eca0a5ac767f52f43e6cd4d1fc9927cbea2b784c3dad09b75a90ae",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder简历深挖/初学者教程/验证记录.md",
+      "新路径": "文档/学习教程/初学者/实验验证记录-20261120.md",
+      "原文件字节数": 2207,
+      "原文件SHA256": "03076341aa10598ffb85ecc98d3157178d927983edc00a7cbfcbb2a49b6cc23d",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/baseline.md",
+      "新路径": "文档/开发维护/实验基线与复现说明.md",
+      "原文件字节数": 8300,
+      "原文件SHA256": "514ec1d43bcb9183ca1de74a5a9105e596cb6a16ce93dc79a14346e3438465e5",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/demos.md",
+      "新路径": "文档/使用指南/离线演示指南.md",
+      "原文件字节数": 3158,
+      "原文件SHA256": "020f10953a23f622043d10845f8c2bd6d66993e25987ca5934d9c5155a81c355",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/full-stack.md",
+      "新路径": "文档/使用指南/完整链路运行与验收.md",
+      "原文件字节数": 3669,
+      "原文件SHA256": "537312b71c1475c1ba0ef502769fcd5ab90179b8ab512d9f78d7bb48eadb73fe",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/quality-evaluation.md",
+      "新路径": "文档/评估报告/真实质量实验与人工复核规范.md",
+      "原文件字节数": 5203,
+      "原文件SHA256": "b3134ac0d49beb1af8ec81123e0feea32022bc7b01222f48517968609a9fd853",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/steerable-runtime.md",
+      "新路径": "文档/运行架构/可干预运行时协议.md",
+      "原文件字节数": 17664,
+      "原文件SHA256": "702ebea7fe87ba95f2c48089d6ce43013372cce3f90e807abcfa0d514bb1eb3b",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/architecture/steerable-streaming-runtime.md",
+      "新路径": "文档/运行架构/流式观察与运行干预设计.md",
+      "原文件字节数": 37299,
+      "原文件SHA256": "eba55b94daf42c768b3c930525e311237820a954053699eebfa158b72d9345ed",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/adr/README.md",
+      "新路径": "文档/架构决策/决策索引.md",
+      "原文件字节数": 424,
+      "原文件SHA256": "792439739c91fa0cbc4d3ff7acbb3097e1cbb25036bb4a9256ccdf69d2ababfa",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/adr/0001-explicit-loop-over-langgraph.md",
+      "新路径": "文档/架构决策/决策-0001-保留显式主循环.md",
+      "原文件字节数": 1542,
+      "原文件SHA256": "a54ac7d499aa9edbd7a78e1f054fbaba0d25f12e13bb2291ae29be3a00782f1c",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/adr/0002-sqlite-run-store.md",
+      "新路径": "文档/架构决策/决策-0002-运行状态存入数据库.md",
+      "原文件字节数": 1355,
+      "原文件SHA256": "2e67f611556efc4d8a1dac46fe14faa86cba95d97c94fa1699d3368ec9b5ba0a",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/adr/0003-external-evidence-final-judge.md",
+      "新路径": "文档/架构决策/决策-0003-使用外部证据验收.md",
+      "原文件字节数": 1394,
+      "原文件SHA256": "6606d47c6248c5c8a01d6c58c700dc23f17ab9f6aed713bb067a086ffa35ebc9",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/adr/0004-optional-knowledge-workflow.md",
+      "新路径": "文档/架构决策/决策-0004-知识工作流可选集成.md",
+      "原文件字节数": 3718,
+      "原文件SHA256": "b450b32ff027ae0a5bad06316c54abfdb05ec4ddffb445accb1afd3b350fcfc6",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/design/README.md",
+      "新路径": "文档/模块设计/设计索引.md",
+      "原文件字节数": 549,
+      "原文件SHA256": "5ca535d6e9a2dc781126e80924c48fb859b77f848ab54255834fdcfef71699ca",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/design/01-state-machine.md",
+      "新路径": "文档/模块设计/01-运行状态机.md",
+      "原文件字节数": 2950,
+      "原文件SHA256": "88fa2e14a80ff8987a1f09ef4a9456fcc78e19746e692265ed6912d0c638892f",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/design/02-tool-contract.md",
+      "新路径": "文档/模块设计/02-工具契约与安全调度.md",
+      "原文件字节数": 2627,
+      "原文件SHA256": "ac2768ec287a2272d377e0255ba93992771ed58092515fbd3c5034f8aab1dffe",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/design/03-verification.md",
+      "新路径": "文档/模块设计/03-证据验证与完成判定.md",
+      "原文件字节数": 2377,
+      "原文件SHA256": "ebd29d9da24da34f575ee92be7f92623f7f07be5bd2d64b918f11763d6522b23",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/design/04-checkpoint-resume.md",
+      "新路径": "文档/模块设计/04-检查点与崩溃恢复.md",
+      "原文件字节数": 2675,
+      "原文件SHA256": "94f9bb298b8e141308257b074bb35947cc09c9f597255d76107ab856ee00ecb3",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/design/05-evaluation.md",
+      "新路径": "文档/模块设计/05-确定性对照评估.md",
+      "原文件字节数": 2790,
+      "原文件SHA256": "7294a6e76db50ffd90e03942cbef472f9ce5ab9d007301275e9562d895c01bc4",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/design/06-repository-knowledge.md",
+      "新路径": "文档/模块设计/06-仓库索引与引用问答.md",
+      "原文件字节数": 6709,
+      "原文件SHA256": "be1cca68a287e39f9f4190ef9a9e3ffc6c990a1af201306258cace46541dcd85",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/design/07-memory-workflow-contracts.md",
+      "新路径": "文档/模块设计/07-记忆与工作流数据契约.md",
+      "原文件字节数": 2879,
+      "原文件SHA256": "f5fe7a8b37928b529e57d2aa77a2a33678dda4e58f749ebd171d7e37d670b714",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/design/08-project-memory.md",
+      "新路径": "文档/模块设计/08-项目长期记忆.md",
+      "原文件字节数": 5220,
+      "原文件SHA256": "13266ffe9669ee6679874a931c3a640398994934feedf77fe7c1b5811fae6eae",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/design/09-durable-graph-workflows.md",
+      "新路径": "文档/模块设计/09-持久图工作流.md",
+      "原文件字节数": 6979,
+      "原文件SHA256": "0f6f810912516f54fedc13b1d9171d56f74479349e912d3f6041fdbc2898fb10",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/design/10-knowledge-mcp.md",
+      "新路径": "文档/模块设计/10-知识工具接入.md",
+      "原文件字节数": 4505,
+      "原文件SHA256": "c210f664aaa46ff6c0ef7bb3f3c883c8e70e11131f5726ff3cc0d3ce3f6cb762",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/learning/README.md",
+      "新路径": "文档/学习教程/上游源码/学习路线（历史基线）.md",
+      "原文件字节数": 11844,
+      "原文件SHA256": "2bb7cdf3e90f7aaf75d3904c31e315935f8b0ff849faac3cd4819bcfd805ef01",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "CoreCoder/docs/learning/01-agent-loop.md",
+      "新路径": "文档/学习教程/上游源码/01-主循环与消息协议（历史基线）.md",
+      "原文件字节数": 10226,
+      "原文件SHA256": "85363f837e7c83e36e3f946009c1b32bfd014f7054e489d4cb52424cd834a656",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "CoreCoder/docs/learning/VALIDATION.md",
+      "新路径": "文档/学习教程/上游源码/验证记录-20261026.md",
+      "原文件字节数": 2341,
+      "原文件SHA256": "6ba3b1d848280054d557ae3a080cba608a7a4161795dec33aae2834aeee046eb",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "CoreCoder/docs/roadmap/llm-engineering-execution-plan.zh-CN.md",
+      "新路径": "文档/实施记录/第一阶段计划（历史设计基准）.md",
+      "原文件字节数": 55797,
+      "原文件SHA256": "f89b47eb57f8294a411938a1aeb84d05f266afadbba8a1c5be35bc5203311be4",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/roadmap/implementation-status.zh-CN.md",
+      "新路径": "文档/实施记录/第一阶段实施记录-20261113.md",
+      "原文件字节数": 7355,
+      "原文件SHA256": "da49033ca3bfcc1111b17909bd1484279c9844226476a9dc1d6e803128405385",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/roadmap/next-stage-execution-plan.zh-CN.md",
+      "新路径": "文档/实施记录/后续阶段计划（历史设计基准）.md",
+      "原文件字节数": 50015,
+      "原文件SHA256": "2efc5278be94716fa2685e4f043cb4601dfbf5fb6aa2aebbab99fde764cab9a9",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/docs/roadmap/next-stage-status.zh-CN.md",
+      "新路径": "文档/实施记录/后续阶段实施记录-20261118.md",
+      "原文件字节数": 14956,
+      "原文件SHA256": "41649959f40779e3b30198459dd4cedcc55aa424884fe32136c61f6cebf7a031",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "docs/learning/README.md",
+      "新路径": "文档/学习教程/上游源码/学习路线（历史基线）.md",
+      "原文件字节数": 10834,
+      "原文件SHA256": "7dd597f5027a80f56cfcb590700eba78f2918acaef2e3815bf982f8c8259b938",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "docs/learning/01-agent-loop.md",
+      "新路径": "文档/学习教程/上游源码/01-主循环与消息协议（历史基线）.md",
+      "原文件字节数": 9950,
+      "原文件SHA256": "3852e1e97fe91bd69e700256fa4e026eb115755d9160426ae7ee26cb941c673c",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "docs/learning/VALIDATION.md",
+      "新路径": "文档/学习教程/上游源码/验证记录-20261026.md",
+      "原文件字节数": 2341,
+      "原文件SHA256": "6ba3b1d848280054d557ae3a080cba608a7a4161795dec33aae2834aeee046eb",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "CoreCoder/article/00-index.md",
+      "新路径": "文档/原理教程/00-阅读导航.md",
+      "原文件字节数": 7138,
+      "原文件SHA256": "ba83d9828ba4de46dbd702534dacf0757ab9b58adc340d9725b41c890e674e78",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/00-index_EN.md",
+      "新路径": "文档/原理教程/00-阅读导航（英文）.md",
+      "原文件字节数": 8074,
+      "原文件SHA256": "187e841bb832b1c8b2df57b264dbf3cec2477835e6c1fcf45ad389c5e85aa115",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/01-the-loop.md",
+      "新路径": "文档/原理教程/01-主循环.md",
+      "原文件字节数": 11159,
+      "原文件SHA256": "e825e80de44b63d3d48f34538a33b9fc06e26edfb9ab23a23b0d0061dfd81902",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/01-the-loop_EN.md",
+      "新路径": "文档/原理教程/01-主循环（英文）.md",
+      "原文件字节数": 12416,
+      "原文件SHA256": "f6f05761608280bda0cde3ddf9e1b26777d5b439fdafa515baa29ebca6719c6f",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/02-tools.md",
+      "新路径": "文档/原理教程/02-工具系统.md",
+      "原文件字节数": 16470,
+      "原文件SHA256": "038be240731016ce17f2bf4dd8308864b0c58fa6487ff28ca36cf1c3164bacd7",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/02-tools_EN.md",
+      "新路径": "文档/原理教程/02-工具系统（英文）.md",
+      "原文件字节数": 18080,
+      "原文件SHA256": "962f4a5690c41233975a6404b74940ef7fdce4c76cbd88ff616cccd7356fabb5",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/03-llm-and-cost.md",
+      "新路径": "文档/原理教程/03-模型接入与成本.md",
+      "原文件字节数": 12560,
+      "原文件SHA256": "6a14068aed7966f0e583d3876069f6b86a67d10aaaf9601eda066bbaa764eb84",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/03-llm-and-cost_EN.md",
+      "新路径": "文档/原理教程/03-模型接入与成本（英文）.md",
+      "原文件字节数": 13911,
+      "原文件SHA256": "9a4c5f2d5641d1d8d82b75ca8f66dac3d62a8833b0a38a9086118a84ecd068a0",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/04-context.md",
+      "新路径": "文档/原理教程/04-上下文管理.md",
+      "原文件字节数": 10883,
+      "原文件SHA256": "a4973b21bfb35a38a29e835fb5bc773612715db4c07423b197df25dd63f28ad9",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/04-context_EN.md",
+      "新路径": "文档/原理教程/04-上下文管理（英文）.md",
+      "原文件字节数": 12516,
+      "原文件SHA256": "83620b15e2acbd30a0688bba3f63414fb299d34ab97f724ab056bcfe1e2ce17c",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/05-parallel-and-subagents.md",
+      "新路径": "文档/原理教程/05-并行与子代理.md",
+      "原文件字节数": 11008,
+      "原文件SHA256": "d6efedaccd5d2d4fdd3d650c7e2250e4bf2ed57dba4356753b631d819b321d8b",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/05-parallel-and-subagents_EN.md",
+      "新路径": "文档/原理教程/05-并行与子代理（英文）.md",
+      "原文件字节数": 12480,
+      "原文件SHA256": "6e6b9cd2f6d13cd26169cee010ce846ec608202b142e94a09c2ba81ea95be518",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/06-session-and-cli.md",
+      "新路径": "文档/原理教程/06-会话与命令行.md",
+      "原文件字节数": 10298,
+      "原文件SHA256": "0a342ac87a79aa6295530054c306e8c6beccf974f5b2dd4308edb1d9449b56a9",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/06-session-and-cli_EN.md",
+      "新路径": "文档/原理教程/06-会话与命令行（英文）.md",
+      "原文件字节数": 11418,
+      "原文件SHA256": "fdd0f2c1d262c36e01c0944ccb9dff674b1fba2e6d572eb022ad51d3d3920881",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/07-build-your-own.md",
+      "新路径": "文档/原理教程/07-构建自己的代理.md",
+      "原文件字节数": 11559,
+      "原文件SHA256": "36848299e0a21679702572e46f1bd69a181b085a5c3c9bfd73145530cc390ff6",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/07-build-your-own_EN.md",
+      "新路径": "文档/原理教程/07-构建自己的代理（英文）.md",
+      "原文件字节数": 12731,
+      "原文件SHA256": "fb7c0225db0f2957fdf246fc04c9e4676fb299497055f514895601907831527d",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/08-extensibility.md",
+      "新路径": "文档/原理教程/08-扩展机制.md",
+      "原文件字节数": 8105,
+      "原文件SHA256": "08e810ef7c070951dec01033675dbc1acbd0f4a3d18b7deb7cd950c5c4581aa1",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/08-extensibility_EN.md",
+      "新路径": "文档/原理教程/08-扩展机制（英文）.md",
+      "原文件字节数": 8067,
+      "原文件SHA256": "41ec6e40f66743844e08ed9faca27a867753ef56a6fa7534f27fb2f59734c6b9",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/article/claude-code-source-analysis.md",
+      "新路径": "文档/原理教程/外部项目源码分析（历史参考）.md",
+      "原文件字节数": 17431,
+      "原文件SHA256": "2e8067179f5e9b1eba549418cce8749255b93c598395b6b48b257558d809d156",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/assets/demo-plan-hooks.gif",
+      "新路径": "文档/资源/计划与钩子演示.gif",
+      "原文件字节数": 104798,
+      "原文件SHA256": "a591db639025cc73bcf16b59ead29c140a8c4785ee2c6423120212cbc809221a",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/assets/demo.png",
+      "新路径": "文档/资源/演示截图.png",
+      "原文件字节数": 89738,
+      "原文件SHA256": "a3d03893ceaa9b559a90bd955f01f4b04e9804ec74620d2d1e42d77b6b48fced",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/assets/demo_en.png",
+      "新路径": "文档/资源/演示截图（英文）.png",
+      "原文件字节数": 90473,
+      "原文件SHA256": "0ed4458d7c1dc8d9a94d8196dfd1817476f1f01c754384e611c4bf6ba52a059b",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/evals/results/baseline.md",
+      "新路径": "文档/评估报告/基础可靠性/基线评估.md",
+      "原文件字节数": 8647,
+      "原文件SHA256": "f0f8c5da11d14cfc0de28165467da468259e1c1ee42ef3a5efab9a0cae75c24f",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "CoreCoder/evals/results/candidate.md",
+      "新路径": "文档/评估报告/基础可靠性/候选评估.md",
+      "原文件字节数": 8613,
+      "原文件SHA256": "d7dcc5e067d04b4c1c6639ff1c48a6fc63c661ede2a73e559056859852d7f0bd",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "CoreCoder/evals/results/comparison.md",
+      "新路径": "文档/评估报告/基础可靠性/对照评估.md",
+      "原文件字节数": 5152,
+      "原文件SHA256": "43f325a23f1512142d5a877e6d0015322fc59d741d8abfe55d6a221c8144ff24",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "CoreCoder/evals/results/steering_eval.md",
+      "新路径": "文档/评估报告/运行干预/运行干预评估.md",
+      "原文件字节数": 967,
+      "原文件SHA256": "481f9ec783bcf8540da0fe51edfdc8b827971ed08e95ed73937cdad7fb332727",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/evals/results/full-stack/README.md",
+      "新路径": "文档/评估报告/完整链路/验收记录-20261118.md",
+      "原文件字节数": 1487,
+      "原文件SHA256": "f0d064619a2e6bd3974f97729f38c6844ee380994dac9fe2ef5384de109e42d6",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/evals/results/llm-engineering/prompts-offline.md",
+      "新路径": "文档/评估报告/模型与提示词/首轮提示词契约评估.md",
+      "原文件字节数": 328,
+      "原文件SHA256": "9084927227b4b912395bd9af4770fec7f35ff4eddd129772efc4b9e195606d5a",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/evals/results/llm-engineering/reliability-baseline.md",
+      "新路径": "文档/评估报告/基础可靠性/基线评估.md",
+      "原文件字节数": 8647,
+      "原文件SHA256": "f0f8c5da11d14cfc0de28165467da468259e1c1ee42ef3a5efab9a0cae75c24f",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "CoreCoder/evals/results/llm-engineering/reliability-candidate.md",
+      "新路径": "文档/评估报告/基础可靠性/候选评估.md",
+      "原文件字节数": 8613,
+      "原文件SHA256": "d7dcc5e067d04b4c1c6639ff1c48a6fc63c661ede2a73e559056859852d7f0bd",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "CoreCoder/evals/results/llm-engineering/reliability-comparison.md",
+      "新路径": "文档/评估报告/基础可靠性/对照评估.md",
+      "原文件字节数": 5152,
+      "原文件SHA256": "43f325a23f1512142d5a877e6d0015322fc59d741d8abfe55d6a221c8144ff24",
+      "处理": "合并或去重"
+    },
+    {
+      "原路径": "CoreCoder/evals/results/next-stage/knowledge-fixture-dev.md",
+      "新路径": "文档/评估报告/仓库知识/开发集流程评估.md",
+      "原文件字节数": 662,
+      "原文件SHA256": "3c095a264b93d7ecf941de207d1a3e49713c69d2a1000f3fe4afa43bf1edea15",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/evals/results/next-stage/knowledge-fixture-holdout.md",
+      "新路径": "文档/评估报告/仓库知识/留出集流程评估.md",
+      "原文件字节数": 665,
+      "原文件SHA256": "0ec3cb88acbfade4559e89911d5a1ae581a893d8420ffa3cd923eb402c6f0dc8",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/evals/results/next-stage/memory-fixture.md",
+      "新路径": "文档/评估报告/项目记忆/记忆上下文评估.md",
+      "原文件字节数": 346,
+      "原文件SHA256": "48881c519b78076c7241d453081a1d3dfee8d65f9b7b0424dc1e5e26903ff5e7",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/evals/results/next-stage/prompts-final.md",
+      "新路径": "文档/评估报告/模型与提示词/提示词契约评估.md",
+      "原文件字节数": 328,
+      "原文件SHA256": "9084927227b4b912395bd9af4770fec7f35ff4eddd129772efc4b9e195606d5a",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder/evals/results/next-stage/workflow-contracts.md",
+      "新路径": "文档/评估报告/工作流恢复/工作流契约评估.md",
+      "原文件字节数": 652,
+      "原文件SHA256": "c80e9c5e1299b4d27a2c216922a9e9aa3b1ae4a6f6643b293db4c795eb703a65",
+      "处理": "迁移并更新引用"
+    },
+    {
+      "原路径": "CoreCoder简历深挖/初学者学习指南.pdf",
+      "处理": "删除旧版导出副本，使用可维护的学习指南正文",
+      "原文件SHA256": "3d9eaf8798861cb1ef44598a0da6fd253d187b65f323624389b63c6cabb2ce72"
+    }
+  ]
+}

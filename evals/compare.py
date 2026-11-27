@@ -6,6 +6,8 @@ import argparse
 import json
 from pathlib import Path
 
+from evals.report import markdown_report_path
+
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_RESULTS = Path(__file__).resolve().parent / "results"
 DEFAULT_GATES = Path(__file__).resolve().parent / "gates.json"
@@ -258,7 +260,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("baseline")
     parser.add_argument("candidate")
     parser.add_argument("--gates", default=str(DEFAULT_GATES))
-    parser.add_argument("--output", default=str(DEFAULT_RESULTS / "comparison.md"))
+    parser.add_argument("--output", default=str(markdown_report_path(DEFAULT_RESULTS / "comparison.json")))
     args = parser.parse_args(argv)
 
     gates = json.loads(Path(args.gates).read_text(encoding="utf-8"))

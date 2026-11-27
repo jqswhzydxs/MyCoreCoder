@@ -16,6 +16,7 @@ from corecoder.integrations.langchain_bridge import StructuredOutputError, Struc
 from corecoder.integrations.model_gateway import ModelGateway
 from corecoder.llm import LLMResponse
 from corecoder.prompts.registry import load_prompt
+from evals.report import markdown_report_path
 
 ROOT = Path(__file__).resolve().parent.parent
 CASES = ROOT / "evals/cases/prompts/contracts.json"
@@ -87,7 +88,7 @@ def main(argv: list[str] | None = None) -> int:
     for v, result in report["results"].items():
         lines.append(f"| {v} | {result['passed']} / {result['total']} |")
     lines.extend(["", "Provider tokens and cost: unavailable. Fixture outputs are fixed across versions."])
-    args.output.with_suffix(".md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    markdown_report_path(args.output).write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
     return int(any(result["passed"] != result["total"] for result in report["results"].values()))
 

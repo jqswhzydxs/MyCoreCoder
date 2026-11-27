@@ -1,0 +1,665 @@
+{
+  "核查日期": "2026-11-26",
+  "说明": "直属脚本与报告已逐份核查归档，当前仅列历史测试缓存、旧隔离解释器、工具下载与打包产物；有效开发环境 .venv 不在清单内。",
+  "目录": [
+    {
+      "路径": ".tmp/source-course-audit-20261120-tests",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_budget_exhaustion_in_chil0\\.corecoder\\runs.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\memory\\memories.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\runs.db.claims\\223a1f9c11753ac821651830678be860b756869a3d305c62e5372a95113103d9.lock",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\budgets.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\checkpoints.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\payloads.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\operation-claims\\9361d8f00acd9c18e1d8b4bc7fba8d18bf7b8df107ae39b3fa082cf83a078ad0.lock"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-ci-readme",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_allow_all_approves_withou0\\a.txt",
+        "test_allow_all_approves_withou0\\b.txt",
+        "test_allow_once_asks_again_for0\\a.txt",
+        "test_allow_once_asks_again_for0\\b.txt"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-ci-readme-normal",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_allow_all_approves_withou0\\a.txt",
+        "test_allow_all_approves_withou0\\b.txt",
+        "test_allow_once_asks_again_for0\\a.txt",
+        "test_allow_once_asks_again_for0\\b.txt"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-final-base310",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_allow_all_approves_withou0\\a.txt",
+        "test_allow_all_approves_withou0\\b.txt",
+        "test_allow_once_asks_again_for0\\a.txt",
+        "test_allow_once_asks_again_for0\\b.txt",
+        "test_always_allow_is_remembere0\\a.txt",
+        "test_always_allow_is_remembere0\\b.txt",
+        "test_always_allow_persists_acr0\\permissions.json"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-final-engineering-20261113",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_allow_all_approves_withou0\\a.txt",
+        "test_allow_all_approves_withou0\\b.txt",
+        "test_allow_once_asks_again_for0\\a.txt",
+        "test_allow_once_asks_again_for0\\b.txt",
+        "test_always_allow_is_remembere0\\a.txt",
+        "test_always_allow_is_remembere0\\b.txt",
+        "test_always_allow_persists_acr0\\permissions.json"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-final-frozen312",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_allow_all_approves_withou0\\a.txt",
+        "test_allow_all_approves_withou0\\b.txt",
+        "test_allow_once_asks_again_for0\\a.txt",
+        "test_allow_once_asks_again_for0\\b.txt"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-final-mcp312",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_allow_all_approves_withou0\\a.txt",
+        "test_allow_all_approves_withou0\\b.txt",
+        "test_allow_once_asks_again_for0\\a.txt",
+        "test_allow_once_asks_again_for0\\b.txt"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-final-provider312",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_allow_all_approves_withou0\\a.txt",
+        "test_allow_all_approves_withou0\\b.txt",
+        "test_allow_once_asks_again_for0\\a.txt",
+        "test_allow_once_asks_again_for0\\b.txt"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-full-engineering-20261113",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_allow_all_approves_withou0\\a.txt",
+        "test_allow_all_approves_withou0\\b.txt",
+        "test_allow_once_asks_again_for0\\a.txt",
+        "test_allow_once_asks_again_for0\\b.txt",
+        "test_always_allow_is_remembere0\\a.txt",
+        "test_always_allow_is_remembere0\\b.txt",
+        "test_always_allow_persists_acr0\\permissions.json"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-full-graph312-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_allow_all_approves_withou0\\a.txt",
+        "test_allow_all_approves_withou0\\b.txt",
+        "test_allow_once_asks_again_for0\\a.txt",
+        "test_allow_once_asks_again_for0\\b.txt"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-full-stack-20261118",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_allow_all_approves_withou0\\a.txt",
+        "test_allow_all_approves_withou0\\b.txt",
+        "test_allow_once_asks_again_for0\\a.txt",
+        "test_allow_once_asks_again_for0\\b.txt"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-full-stack-normal-20261118",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_allow_all_approves_withou0\\a.txt",
+        "test_allow_all_approves_withou0\\b.txt",
+        "test_allow_once_asks_again_for0\\a.txt",
+        "test_allow_once_asks_again_for0\\b.txt"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-full312-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_allow_all_approves_withou0\\a.txt",
+        "test_allow_all_approves_withou0\\b.txt",
+        "test_allow_once_asks_again_for0\\a.txt",
+        "test_allow_once_asks_again_for0\\b.txt"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-graph-all-first-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_budget_exhaustion_in_chil0\\.corecoder\\runs.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\memory\\memories.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\runs.db.claims\\e00d46d0bdaa576699e941c78d95a9efc8e387107c3d72de2e083817b815601e.lock",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\budgets.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\checkpoints.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\payloads.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\operation-claims\\91d9e105c5951c545793994c7c246b516b716939da46bd04a73bad2b6f6241d9.lock"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-graph-cli-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_budget_exhaustion_in_chil0\\.corecoder\\runs.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\memory\\memories.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\runs.db.claims\\c54b008f4a17d9bc2d41ab1fdb3e87d028fc0fdf1554bf4f0c4fbc7a3117b211.lock",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\budgets.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\checkpoints.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\payloads.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\operation-claims\\e6327ce0c18a5f9eefe80d5203a1fbcdc44b935a282c4b2d3433944c91f6c310.lock"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-graph-guard-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_budget_exhaustion_in_chil0\\.corecoder\\runs.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\memory\\memories.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\runs.db.claims\\67c3240564d85f4653ad4e0fd48747ffe14e291fd35d75475c06dee78b337008.lock",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\budgets.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\checkpoints.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\payloads.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\operation-claims\\6238632f10b82ce695785c8a99c20f6c52cf843b8415d1f9e44d955a9d3f1678.lock"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-graph-input-gates-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_budget_exhaustion_in_chil0\\.corecoder\\runs.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\memory\\memories.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\runs.db.claims\\bc388e6a21c5a1d62f64d77f8dd117372620d126d32f378c2898a1593da9a6be.lock",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\budgets.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\checkpoints.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\payloads.db",
+        "test_budget_exhaustion_in_chil0\\.corecoder\\workflows\\operation-claims\\a4370b7bdd326bef6ca8171e89e5e1ae6fa3300081d979427dd4555a9557a460.lock"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-graph311-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho0\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho1\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho2\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho3\\.corecoder\\memory\\memories.db"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-graph314-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho0\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho1\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho2\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho3\\.corecoder\\memory\\memories.db"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-json-metadata-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_graph_ask_status_and_resu0\\.corecoder\\runs.db",
+        "test_graph_ask_status_and_resu0\\.corecoder\\knowledge\\metadata.db",
+        "test_graph_ask_status_and_resu0\\.corecoder\\knowledge\\vectors\\chroma.sqlite3",
+        "test_graph_ask_status_and_resu0\\.corecoder\\memory\\memories.db",
+        "test_graph_ask_status_and_resu0\\.corecoder\\workflows\\budgets.db",
+        "test_graph_ask_status_and_resu0\\.corecoder\\workflows\\checkpoints.db",
+        "test_graph_ask_status_and_resu0\\.corecoder\\workflows\\payloads.db"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-knowledge311-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho0\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho1\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho2\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho3\\.corecoder\\memory\\memories.db"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-knowledge312-first-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_cleanup_is_idempotent_pre0\\.corecoder\\knowledge\\metadata.db",
+        "test_cleanup_is_idempotent_pre0\\.corecoder\\knowledge\\vectors\\chroma.sqlite3",
+        "test_cleanup_is_idempotent_pre0\\corecoder\\runtime.py",
+        "test_cleanup_is_idempotent_pre0\\docs\\new.md",
+        "test_cleanup_is_idempotent_pre0\\docs\\recovery.md",
+        "test_cleanup_is_idempotent_pre0\\docs\\verification.md",
+        "test_cli_fixture_returns_parse0\\.corecoder\\knowledge\\metadata.db"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-knowledge314-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho0\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho1\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho2\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho3\\.corecoder\\memory\\memories.db"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-lexical-regression-py312",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_a_broken_pricing_json_fal0\\pricing.json",
+        "test_a_broken_pricing_json_fal1\\pricing.json",
+        "test_a_broken_pricing_json_fal2\\pricing.json",
+        "test_batched_bash_calls_preser0\\marker.txt",
+        "test_bridge_feeds_real_agent_a0\\server.pid",
+        "test_bridge_feeds_real_agent_a0\\.corecoder\\knowledge\\metadata.db",
+        "test_bridge_feeds_real_agent_a0\\.corecoder\\knowledge\\vectors\\chroma.sqlite3"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-local-lexical-py314",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_cli_cold_local_index_and_0\\.corecoder\\knowledge\\metadata.db",
+        "test_cli_cold_local_index_and_0\\corecoder\\run_store.py",
+        "test_cli_cold_local_index_and_0\\docs\\recovery.md",
+        "test_cli_cold_local_index_and_1\\corecoder.toml",
+        "test_cli_cold_local_index_and_1\\.corecoder\\knowledge\\metadata.db",
+        "test_cli_cold_local_index_and_1\\corecoder\\run_store.py",
+        "test_cli_cold_local_index_and_1\\docs\\recovery.md"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-mcp-first-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_bridge_feeds_real_agent_a0\\server.pid",
+        "test_bridge_feeds_real_agent_a0\\.corecoder\\knowledge\\metadata.db",
+        "test_bridge_feeds_real_agent_a0\\.corecoder\\knowledge\\vectors\\chroma.sqlite3",
+        "test_bridge_feeds_real_agent_a0\\corecoder\\journal.py",
+        "test_explicit_sdk_config_does_0\\mcp.json",
+        "test_explicit_sdk_config_does_0\\server.pid",
+        "test_explicit_sdk_config_does_0\\.corecoder\\knowledge\\metadata.db"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-memory-first-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_forged_model_source_never0\\.corecoder\\memory\\memories.db",
+        "test_model_output_stays_candid0\\.corecoder\\memory\\memories.db"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-memory-prompt-db0600ea32544255909132eddad5c7e1",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho0\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho1\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho2\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho3\\.corecoder\\memory\\memories.db"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-memory-qa-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho0\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho1\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho2\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho3\\.corecoder\\memory\\memories.db"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-memory-second-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho0\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho1\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho2\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho3\\.corecoder\\memory\\memories.db"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-next-stage-primary-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_allow_all_approves_withou0\\a.txt",
+        "test_allow_all_approves_withou0\\b.txt",
+        "test_allow_once_asks_again_for0\\a.txt",
+        "test_allow_once_asks_again_for0\\b.txt",
+        "test_always_allow_is_remembere0\\a.txt",
+        "test_always_allow_is_remembere0\\b.txt",
+        "test_always_allow_persists_acr0\\permissions.json"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-next-stage-start-20261116",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_allow_all_approves_withou0\\a.txt",
+        "test_allow_all_approves_withou0\\b.txt",
+        "test_allow_once_asks_again_for0\\a.txt",
+        "test_allow_once_asks_again_for0\\b.txt",
+        "test_always_allow_is_remembere0\\a.txt",
+        "test_always_allow_is_remembere0\\b.txt",
+        "test_always_allow_persists_acr0\\permissions.json"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-of-asus",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "pytest-34\\test_allow_all_approves_withou0\\a.txt",
+        "pytest-34\\test_allow_all_approves_withou0\\b.txt",
+        "pytest-34\\test_allow_once_asks_again_for0\\a.txt",
+        "pytest-34\\test_allow_once_asks_again_for0\\b.txt",
+        "pytest-34\\test_always_allow_is_remembere0\\a.txt",
+        "pytest-34\\test_always_allow_is_remembere0\\b.txt",
+        "pytest-34\\test_always_allow_persists_acr0\\permissions.json"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-owner-stdio-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-permission-probe-8b7f4217c16346a8b1f8057ba7677742",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_bad_ttl_is_rejected_witho0\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho1\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho2\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho3\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho4\\.corecoder\\memory\\memories.db",
+        "test_bad_ttl_is_rejected_witho5\\.corecoder\\memory\\memories.db",
+        "test_cli_is_local_json_and_cle0\\.corecoder\\memory\\memories.db"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-probe",
+      "用途": "历史测试临时数据",
+      "样例": [],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-process-validation-20261113",
+      "用途": "历史测试临时数据",
+      "样例": [],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-py310-final-20261113",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_allow_all_approves_withou0\\a.txt",
+        "test_allow_all_approves_withou0\\b.txt",
+        "test_allow_once_asks_again_for0\\a.txt",
+        "test_allow_once_asks_again_for0\\b.txt",
+        "test_always_allow_is_remembere0\\a.txt",
+        "test_always_allow_is_remembere0\\b.txt",
+        "test_always_allow_persists_acr0\\permissions.json"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-steering-e2e",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_control_log_records_recei0\\runs.sqlite3",
+        "test_redirect_skips_unstarted_0\\runs.sqlite3",
+        "test_unapplied_steering_become0\\runs.sqlite3"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-steering-e2e-2",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_control_log_records_recei0\\runs.sqlite3",
+        "test_redirect_skips_unstarted_0\\runs.sqlite3",
+        "test_unapplied_steering_become0\\runs.sqlite3"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-user-b44a402f376c46789349abbafebaf343",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_actual_verified_agent_run0\\artifact.md",
+        "test_actual_verified_agent_run0\\runs.db",
+        "test_actual_verified_agent_run0\\.corecoder\\memory\\memories.db",
+        "test_allow_all_approves_withou0\\a.txt",
+        "test_allow_all_approves_withou0\\b.txt",
+        "test_allow_once_asks_again_for0\\a.txt",
+        "test_allow_once_asks_again_for0\\b.txt"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/pytest-workflow-foundation-20261117",
+      "用途": "历史测试临时数据",
+      "样例": [
+        "test_cancelled_model_adapter_c0\\budget.db",
+        "test_child_agent_and_summary_s0\\budget.db",
+        "test_child_agent_and_summary_s0\\runs.db",
+        "test_claim_excludes_a_real_sec0\\operation.lock",
+        "test_durable_budget_retains_re0\\budget.db",
+        "test_durable_cost_and_reservat0\\budget.db",
+        "test_durable_cost_and_reservat0\\other.db"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/python-runtimes",
+      "用途": "历史打包与隔离运行环境",
+      "样例": [
+        ".gitignore",
+        ".lock",
+        "cpython-3.11-windows-x86_64-none\\BUILD",
+        "cpython-3.11-windows-x86_64-none\\LICENSE.txt",
+        "cpython-3.11-windows-x86_64-none\\python.exe",
+        "cpython-3.11-windows-x86_64-none\\DLLs\\libcrypto-3-x64.dll",
+        "cpython-3.11-windows-x86_64-none\\DLLs\\libffi-8.dll"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/tooling",
+      "用途": "历史打包与隔离运行环境",
+      "样例": [
+        "bin\\uv.exe",
+        "bin\\uvw.exe",
+        "bin\\uvx.exe",
+        "uv\\py.typed",
+        "uv\\_find_uv.py",
+        "uv\\__init__.py",
+        "uv\\__pycache__\\_find_uv.cpython-314.pyc"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/wheel-final",
+      "用途": "历史打包与隔离运行环境",
+      "样例": [
+        "bin\\corecoder.exe",
+        "corecoder\\agent.py",
+        "corecoder\\budget.py",
+        "corecoder\\checkpoints.py",
+        "corecoder\\integrations\\langchain_bridge.py",
+        "corecoder\\integrations\\model_gateway.py",
+        "corecoder\\integrations\\__init__.py"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/wheel-install-20261113",
+      "用途": "历史打包与隔离运行环境",
+      "样例": [
+        "bin\\corecoder.exe",
+        "corecoder\\agent.py",
+        "corecoder\\budget.py",
+        "corecoder\\checkpoints.py",
+        "corecoder\\integrations\\langchain_bridge.py",
+        "corecoder\\integrations\\model_gateway.py",
+        "corecoder\\integrations\\__init__.py"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/wheel-outside-py310",
+      "用途": "历史打包与隔离运行环境",
+      "样例": [
+        ".corecoder\\memory\\memories.db"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/wheel-outside-py310-20261117031440",
+      "用途": "历史打包与隔离运行环境",
+      "样例": [
+        ".corecoder\\memory\\memories.db"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/wheel-outside-py312",
+      "用途": "历史打包与隔离运行环境",
+      "样例": [
+        "examples\\graph_resume_demo.py",
+        "examples\\knowledge_index_demo.py",
+        "examples\\knowledge_mcp_client.py",
+        "examples\\__pycache__\\graph_resume_demo.cpython-312.pyc",
+        "examples\\__pycache__\\knowledge_mcp_client.cpython-312.pyc",
+        "examples\\__pycache__\\knowledge_mcp_demo.cpython-312.pyc"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/wheel-outside-py312-20261117031440",
+      "用途": "历史打包与隔离运行环境",
+      "样例": [
+        "examples\\graph_resume_demo.py",
+        "examples\\knowledge_index_demo.py",
+        "examples\\knowledge_mcp_client.py",
+        "examples\\__pycache__\\graph_resume_demo.cpython-312.pyc",
+        "examples\\__pycache__\\knowledge_mcp_client.cpython-312.pyc",
+        "examples\\__pycache__\\knowledge_mcp_demo.cpython-312.pyc"
+      ],
+      "读取受限": false
+    },
+    {
+      "路径": "CoreCoder/.tmp/wheelhouse",
+      "用途": "历史打包与隔离运行环境",
+      "样例": [
+        "chroma-release.json",
+        "chromadb-1.5.9-cp39-abi3-win_amd64.whl",
+        "onnx-release.json"
+      ],
+      "读取受限": false
+    }
+  ]
+}

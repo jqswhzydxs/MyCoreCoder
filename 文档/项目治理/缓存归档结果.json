@@ -1,0 +1,256 @@
+{
+  "日期": "2026-11-26",
+  "归档路径": "C:\\Users\\asus\\AppData\\Local\\Temp\\CoreCoder-历史缓存完整归档-20261126.zip",
+  "归档字节数": 165473338,
+  "SHA256": "1de3a0c4b09487a18c9c951f4d2d84292c83a44b99ce6898441fc55d82720ec3",
+  "逐文件校验通过": true,
+  "说明": "完整保存原缓存文件；重解析链接只记录目标而不读取链接外内容。详表位于归档内的缓存归档清单.json。",
+  "目录": {
+    ".tmp/source-course-audit-20261120-tests": {
+      "文件数": 459,
+      "字节数": 18832945,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-ci-readme": {
+      "文件数": 241,
+      "字节数": 4425077,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-ci-readme-normal": {
+      "文件数": 241,
+      "字节数": 4425237,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-final-base310": {
+      "文件数": 182,
+      "字节数": 3033850,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-final-engineering-20261113": {
+      "文件数": 144,
+      "字节数": 1777683,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-final-frozen312": {
+      "文件数": 613,
+      "字节数": 21273032,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-final-mcp312": {
+      "文件数": 612,
+      "字节数": 21272867,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-final-provider312": {
+      "文件数": 613,
+      "字节数": 21273086,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-full-engineering-20261113": {
+      "文件数": 141,
+      "字节数": 1664296,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-full-graph312-20261117": {
+      "文件数": 554,
+      "字节数": 17909315,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-full-stack-20261118": {
+      "文件数": 642,
+      "字节数": 22258020,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-full-stack-normal-20261118": {
+      "文件数": 642,
+      "字节数": 22258191,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-full312-20261117": {
+      "文件数": 328,
+      "字节数": 10814583,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-graph-all-first-20261117": {
+      "文件数": 124,
+      "字节数": 3862680,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-graph-cli-20261117": {
+      "文件数": 270,
+      "字节数": 9424259,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-graph-guard-20261117": {
+      "文件数": 202,
+      "字节数": 6086849,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-graph-input-gates-20261117": {
+      "文件数": 221,
+      "字节数": 7315750,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-graph311-20261117": {
+      "文件数": 442,
+      "字节数": 17610574,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-graph314-20261117": {
+      "文件数": 442,
+      "字节数": 17610574,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-json-metadata-20261117": {
+      "文件数": 36,
+      "字节数": 1413351,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-knowledge311-20261117": {
+      "文件数": 178,
+      "字节数": 8713213,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-knowledge312-first-20261117": {
+      "文件数": 146,
+      "字节数": 7730123,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-knowledge314-20261117": {
+      "文件数": 184,
+      "字节数": 9045360,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-lexical-regression-py312": {
+      "文件数": 477,
+      "字节数": 19383317,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-local-lexical-py314": {
+      "文件数": 24,
+      "字节数": 742833,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-mcp-first-20261117": {
+      "文件数": 19,
+      "字节数": 1164051,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-memory-first-20261117": {
+      "文件数": 2,
+      "字节数": 65536,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-memory-prompt-db0600ea32544255909132eddad5c7e1": {
+      "文件数": 97,
+      "字节数": 4112808,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-memory-qa-20261117": {
+      "文件数": 73,
+      "字节数": 3427319,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-memory-second-20261117": {
+      "文件数": 67,
+      "字节数": 3103364,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-next-stage-primary-20261117": {
+      "文件数": 171,
+      "字节数": 2191494,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-next-stage-start-20261116": {
+      "文件数": 144,
+      "字节数": 1777658,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-of-asus": {
+      "文件数": 432,
+      "字节数": 5332480,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-permission-probe-8b7f4217c16346a8b1f8057ba7677742": {
+      "文件数": 26,
+      "字节数": 725036,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-py310-final-20261113": {
+      "文件数": 144,
+      "字节数": 1776433,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-steering-e2e": {
+      "文件数": 3,
+      "字节数": 278528,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-steering-e2e-2": {
+      "文件数": 3,
+      "字节数": 278528,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-user-b44a402f376c46789349abbafebaf343": {
+      "文件数": 646,
+      "字节数": 22276010,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/pytest-workflow-foundation-20261117": {
+      "文件数": 13,
+      "字节数": 393224,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/python-runtimes": {
+      "文件数": 7623,
+      "字节数": 140006886,
+      "链接数": 2
+    },
+    "CoreCoder/.tmp/tooling": {
+      "文件数": 18,
+      "字节数": 34001503,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/wheel-final": {
+      "文件数": 105,
+      "字节数": 1332223,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/wheel-install-20261113": {
+      "文件数": 105,
+      "字节数": 1332223,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/wheel-outside-py310": {
+      "文件数": 1,
+      "字节数": 32768,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/wheel-outside-py310-20261117031440": {
+      "文件数": 1,
+      "字节数": 32768,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/wheel-outside-py312": {
+      "文件数": 11,
+      "字节数": 41300,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/wheel-outside-py312-20261117031440": {
+      "文件数": 11,
+      "字节数": 42784,
+      "链接数": 0
+    },
+    "CoreCoder/.tmp/wheelhouse": {
+      "文件数": 4,
+      "字节数": 40282564,
+      "链接数": 0
+    }
+  },
+  "耗时秒": 84.0,
+  "原目录清理完成": true,
+  "已清理归档目录数": 51,
+  "已清理源码字节码文件数": 629,
+  "已移除空字节码目录数": 17,
+  "空临时根目录已移除": true
+}

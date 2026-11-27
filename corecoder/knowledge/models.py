@@ -11,6 +11,7 @@ from typing import Any
 
 SCHEMA_VERSION = 1
 LEXICAL_VERSION = "identifiers-cjk-bigrams-v1"
+DEFAULT_DIRECTORIES = ("corecoder", "docs", "文档/模块设计", "文档/运行架构", "文档/架构决策", "tests")
 
 
 def _sha256(value) -> bool:
@@ -48,7 +49,7 @@ class ProjectScope:
     project_id: str
     root: Path
     data_root: Path
-    directories: tuple[str, ...] = ("corecoder", "docs", "tests")
+    directories: tuple[str, ...] = DEFAULT_DIRECTORIES
 
     def __post_init__(self):
         if not self.owner_id or not self.project_id or not self.root.is_absolute() or not self.data_root.is_absolute():
